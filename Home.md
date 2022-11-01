@@ -1,0 +1,1 @@
+The docs are available at https://aerilym.github.io/spotify/v1/
