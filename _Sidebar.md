@@ -1,0 +1,1 @@
+[Docs](https://aerilym.github.io/spotify/v1/)
